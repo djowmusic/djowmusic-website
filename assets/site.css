@@ -468,3 +468,13 @@ body.has-player{padding-bottom:76px}
 .wed-faq summary::after{content:"+";color:var(--neon);font-size:22px;line-height:1}
 .wed-faq details[open] summary::after{content:"\2212"}
 .wed-faq details p{margin:10px 0 0}
+/* OWVRSZ merch grid */
+.merch{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px)}
+.merch-item{display:flex;flex-direction:column;gap:8px;color:inherit;text-decoration:none}
+.merch-img{display:block;aspect-ratio:1/1;border-radius:6px;overflow:hidden;background:#f3f1ee;border:1px solid var(--line)}
+.merch-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.merch-item:hover .merch-img img{transform:scale(1.04)}
+.merch-item:hover .merch-img{border-color:var(--neon)}
+.merch-name{font-weight:700;font-size:15px;line-height:1.3;margin-top:4px}
+.merch-price{font-size:14px;color:var(--muted);letter-spacing:.04em}
+@media (max-width:900px){.merch{grid-template-columns:repeat(2,1fr)}}
