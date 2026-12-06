@@ -485,3 +485,4 @@ body.has-player{padding-bottom:76px}
 /* product covers on cards */
 .card-cover{width:100%;height:auto;aspect-ratio:1005/565;object-fit:cover;border-radius:4px;border:1px solid var(--line);background:#111}
 .card-hi{border-color:var(--neon);box-shadow:0 0 0 1px rgba(177,77,255,.35),0 18px 50px -20px rgba(177,77,255,.6)}
+#dj-tools .card .price{margin-top:auto}
