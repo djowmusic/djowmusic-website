@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DJOW RVRS | Reverse Reverb Plugin for Vocal Risers (VST3, AU)</title>
+<meta name="description" content="DJOW RVRS is a reverse reverb plugin that turns the first word of a vocal into a tempo-locked riser. VST3 and AU for Mac and Windows. Try it free in your browser.">
+<link rel="canonical" href="https://djowmusic.com/djow-rvrs">
+<meta property="og:type" content="product">
+<meta property="og:title" content="DJOW RVRS | Reverse Reverb Plugin for Vocal Risers (VST3, AU)">
+<meta property="og:description" content="DJOW RVRS is a reverse reverb plugin that turns the first word of a vocal into a tempo-locked riser. VST3 and AU for Mac and Windows. Try it free in your browser.">
+<meta property="og:image" content="https://djowmusic.com/assets/photos/djow-profile.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08060d">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:site_name" content="DJOW">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Figtree:wght@400;600;700&family=Reem+Kufi:wght@600&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=9960776a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DJOW RVRS", "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Audio plugin", "operatingSystem": "macOS, Windows", "description": "Reverse reverb plugin that turns the first word of a vocal into a tempo-locked riser. VST3 on Mac and Windows, AU on Mac.", "url": "https://djowmusic.com/djow-rvrs", "author": {"@type": "Person", "name": "DJOW", "alternateName": "Joseph Daou", "url": "https://djowmusic.com/"}, "offers": {"@type": "Offer", "price": "29", "priceCurrency": "USD", "url": "https://djowmusic.gumroad.com/l/djow-rvrs", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a reverse reverb?", "acceptedAnswer": {"@type": "Answer", "text": "The swell you hear right before a vocal comes in. The classic method takes 6 steps: cut the first word, reverse it, add reverb, bounce it, reverse the bounce and line it up by hand. DJOW RVRS does it in one move."}}, {"@type": "Question", "name": "Which DAWs does DJOW RVRS work in?", "acceptedAnswer": {"@type": "Answer", "text": "FL Studio, Ableton Live, Logic Pro, Cubase, Studio One, Bitwig and Reaper. Pro Tools is not supported."}}, {"@type": "Question", "name": "Does it run on Mac and Windows?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. VST3 on Windows and macOS, and Audio Unit on macOS."}}, {"@type": "Question", "name": "Is there a free version?", "acceptedAnswer": {"@type": "Answer", "text": "You can try the same engine free in your browser on this page, with the demo vocal or your own file. The plugin itself is a one-time payment of $29."}}, {"@type": "Question", "name": "How many computers can I use it on?", "acceptedAnswer": {"@type": "Answer", "text": "One licence key unlocks 2 computers. Activation needs internet once, then the plugin opens offline."}}, {"@type": "Question", "name": "Where are the risers saved?", "acceptedAnswer": {"@type": "Answer", "text": "Every riser you drag out is saved as a 24-bit WAV in Documents/DJOW/RVRS, so the project finds the file next time you open it."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DJOW", "item": "https://djowmusic.com/"}, {"@type": "ListItem", "position": 2, "name": "Shop", "item": "https://djowmusic.com/shop"}, {"@type": "ListItem", "position": 3, "name": "DJOW RVRS", "item": "https://djowmusic.com/djow-rvrs"}]}</script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1334715830744723');fbq('track','PageView');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GZWL5VTJ3J"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-GZWL5VTJ3J');</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="DJOW home">DJ<span>OW</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main"><a href="/music">Music</a><a href="/gigs">Gigs</a><a href="/shop">Shop</a><a href="/bookings">Bookings</a><a href="/about">About</a><a href="/contact">Contact</a><a class="btn btn-neon" href="/bookings">Book DJOW</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Plugin &middot; VST3 &amp; AU &middot; Mac &amp; Windows</span>
+    <h1 style="margin-top:14px">DJOW RVRS reverse reverb plugin</h1>
+    <p class="lede">Turns the first word of a vocal into a riser that swells into that word, locked to your project tempo. Built by DJOW for the one vocal trick he uses in every edit.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px"><a class="btn btn-neon" href="https://djowmusic.gumroad.com/l/djow-rvrs">Get DJOW RVRS - $29</a><a class="btn btn-ghost" href="#try">Try it free</a></div>
+  </div>
+</section>
+
+<section class="section" id="rvrs">
+  <div class="wrap">
+    <div class="product">
+      <div class="visual"><div class="knob-face" aria-hidden="true"><div class="ring"></div><div class="cap"></div><div class="label"><div>RVRS<small>LENGTH</small></div></div></div></div>
+      <div class="copy">
+        <span class="eyebrow">Plugin &middot; Mac &amp; Windows</span>
+        <h3>DJOW RVRS</h3>
+        <p class="measure">Reverse reverb that turns the first word of a vocal into a riser that swells into it, locked to your project tempo.</p>
+        <ul class="ticks">
+          <li>One big knob sets the riser: 1/2, 1, 2 or 4 bars</li>
+          <li>SWEEP, DRIVE, WIDE and CHOP switches, plus a TWEAK panel</li>
+          <li>Drag the riser straight onto a track as a 24-bit WAV</li>
+          <li>VST3 on Mac and Windows, AU on Mac</li>
+          <li>FL Studio, Ableton Live, Logic Pro, Cubase, Studio One, Bitwig, Reaper</li>
+          <li>One licence key unlocks 2 computers</li>
+        </ul>
+        <div class="price">$29<small>one-time payment</small></div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-neon" href="https://djowmusic.gumroad.com/l/djow-rvrs">Buy DJOW RVRS</a><a class="btn btn-ghost" href="#try">Try it free</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="try">
+  <div class="wrap">
+    <div class="section-head"><div><span class="eyebrow">Free in your browser &middot; no download</span><h2>Try DJOW RVRS</h2></div></div>
+    <div class="rv" id="rvrs-demo" data-demo="assets/rvrs/demo-vocal.mp3">
+      <div class="rv-face">
+        <div class="rv-knob-wrap">
+          <button type="button" class="knob-face rv-knob" role="slider" aria-label="Riser length" aria-valuemin="0" aria-valuemax="3"><span class="ring"></span><span class="cap"></span><span class="label"><span>RVRS<small class="rv-len">1 BAR</small></span></span></button>
+          <div class="rv-ticks" role="group" aria-label="Riser length"><button type="button">1/2</button><button type="button">1</button><button type="button">2</button><button type="button">4</button></div>
+        </div>
+        <div class="rv-side">
+          <div class="rv-fx" role="group" aria-label="Effects">
+            <button type="button" data-fx="sweep">SWEEP</button><button type="button" data-fx="drive">DRIVE</button><button type="button" data-fx="wide">WIDE</button><button type="button" data-fx="chop">CHOP</button>
+          </div>
+          <label class="rv-bpm-l">BPM <input class="rv-bpm" type="number" min="60" max="200" value="128" inputmode="numeric"></label>
+          <div class="rv-srcbar"><span class="muted">Vocal:</span> <strong class="rv-src">Demo vocal</strong>
+            <label class="btn btn-ghost rv-up">Use your own vocal<input class="rv-file" type="file" accept="audio/*" hidden></label>
+            <button type="button" class="rv-demo linkish">Back to demo</button></div>
+        </div>
+      </div>
+      <canvas class="rv-wave" aria-label="Riser and vocal waveform"></canvas>
+      <div class="rv-ctrl">
+        <button type="button" class="btn btn-neon rv-play"><span class="when-stopped">&#9654; Play riser into vocal</span><span class="when-playing">&#9632; Stop</span></button>
+        <button type="button" class="btn btn-ghost rv-riser">Riser only</button>
+        <span class="rv-status muted" aria-live="polite">Loading…</span>
+      </div>
+      <p class="muted rv-note">Same engine as the plugin. Your file stays on your device. In your DAW, DJOW RVRS captures the vocal for you and lets you drag the riser straight onto a track as a 24-bit WAV.</p>
+      <div><a class="btn btn-neon" href="https://djowmusic.gumroad.com/l/djow-rvrs">Get DJOW RVRS - $29</a></div>
+    </div>
+  </div>
+</section>
+<script src="assets/rvrs-demo.js?v=0a633a06" defer></script>
+
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow">How it works</span>
+    <h2 style="margin:12px 0 26px">From vocal to riser in four steps</h2>
+    <div class="grid cards">
+      <div class="card"><span class="num">01</span><h3>Insert</h3><p class="muted">Put DJOW RVRS on the vocal track. The audio passes through untouched.</p></div>
+      <div class="card"><span class="num">02</span><h3>Capture</h3><p class="muted">Click CAPTURE and press play before the phrase. Recording starts on the first sound and stops after 2 bars. You can also load or drop an audio file.</p></div>
+      <div class="card"><span class="num">03</span><h3>Preview</h3><p class="muted">The riser renders at the project tempo. PREVIEW plays it.</p></div>
+      <div class="card"><span class="num">04</span><h3>Drag</h3><p class="muted">Drag the purple waveform onto a track and place the end of the clip on the first word.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow">Controls</span>
+    <h2 style="margin:12px 0 22px">One knob, four switches, a TWEAK panel</h2>
+    <div class="venues"><div class="venue"><strong>Big knob</strong><span>Riser length: 1/2 bar, 1 bar, 2 bars or 4 bars</span></div><div class="venue"><strong>SWEEP</strong><span>Low-pass filter opening from 250 Hz to 18 kHz</span></div><div class="venue"><strong>DRIVE</strong><span>Saturation</span></div><div class="venue"><strong>WIDE</strong><span>Wider stereo image</span></div><div class="venue"><strong>CHOP</strong><span>1/16 note gate locked to the grid</span></div><div class="venue"><strong>VOCAL USED</strong><span>How much of the vocal feeds the reverb: 1 beat to 2 bars</span></div><div class="venue"><strong>DECAY</strong><span>Reverb time. Low is a tight swell, high fills the whole riser</span></div><div class="venue"><strong>SIZE</strong><span>Room size</span></div><div class="venue"><strong>DE-ESS</strong><span>Turns down S sounds before the reverb</span></div><div class="venue"><strong>LOW CUT / HIGH CUT</strong><span>Tone of the riser</span></div><div class="venue"><strong>SWELL</strong><span>Shape of the build</span></div><div class="venue"><strong>GAIN</strong><span>Output level</span></div></div>
+    <p class="muted" style="margin-top:18px">Eight factory presets. Your own settings save with the DAW preset system.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow">Questions</span>
+    <div class="wed-faq" style="margin-top:14px"><details><summary>What is a reverse reverb?</summary><p class="muted">The swell you hear right before a vocal comes in. The classic method takes 6 steps: cut the first word, reverse it, add reverb, bounce it, reverse the bounce and line it up by hand. DJOW RVRS does it in one move.</p></details><details><summary>Which DAWs does DJOW RVRS work in?</summary><p class="muted">FL Studio, Ableton Live, Logic Pro, Cubase, Studio One, Bitwig and Reaper. Pro Tools is not supported.</p></details><details><summary>Does it run on Mac and Windows?</summary><p class="muted">Yes. VST3 on Windows and macOS, and Audio Unit on macOS.</p></details><details><summary>Is there a free version?</summary><p class="muted">You can try the same engine free in your browser on this page, with the demo vocal or your own file. The plugin itself is a one-time payment of $29.</p></details><details><summary>How many computers can I use it on?</summary><p class="muted">One licence key unlocks 2 computers. Activation needs internet once, then the plugin opens offline.</p></details><details><summary>Where are the risers saved?</summary><p class="muted">Every riser you drag out is saved as a 24-bit WAV in Documents/DJOW/RVRS, so the project finds the file next time you open it.</p></details></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px"><a class="btn btn-neon" href="https://djowmusic.gumroad.com/l/djow-rvrs">Get DJOW RVRS - $29</a><a class="btn btn-ghost" href="/news/djow-rvrs">Why DJOW built it</a><a class="btn btn-ghost" href="/shop">All plugins and packs</a></div>
+  </div>
+</section>
+
+</main>
+<div class="player" id="player" hidden>
+  <div class="wrap player-in">
+    <img class="p-cover" alt="" width="48" height="48" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+    <div class="p-meta"><strong class="p-title"></strong><span class="p-credit"></span></div>
+    <div class="p-ctrls">
+      <button type="button" class="p-prev" aria-label="Previous track">&#9198;</button>
+      <button type="button" class="p-play" aria-label="Play or pause"><span class="ico"></span></button>
+      <button type="button" class="p-next" aria-label="Next track">&#9197;</button>
+    </div>
+    <div class="p-bar"><span class="p-cur">0:00</span><input type="range" class="p-seek" min="0" max="1000" value="0" aria-label="Seek"><span class="p-dur">0:00</span></div>
+    <a class="p-dl dl" href="#" download>Download</a>
+  </div>
+  <audio preload="none"></audio>
+</div>
+<section class="signup" aria-labelledby="signup-h">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">The list &middot; Free pack</p>
+      <h2 id="signup-h">Join and get 11 tracks free.</h2>
+      <p class="muted">The End of 2026 Pack lands in your inbox, then new music and gig dates first. No spam.</p>
+    </div>
+    <form class="signup-form" novalidate>
+      <label class="sr-only" for="su-email">Email address</label>
+      <input id="su-email" type="email" name="email" placeholder="Your email" autocomplete="email" required>
+      <button type="submit" class="btn btn-neon">Get the pack</button>
+      <p class="su-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <div class="big">DJ<span style="color:var(--neon)">OW</span></div>
+      <p class="muted" style="margin-top:14px">International DJ and producer. Born in Lebanon, based in Dubai.</p>
+    </div>
+    <div>
+      <p class="eyebrow" style="margin-bottom:12px">Site</p>
+      <ul><li><a href="/">Home</a></li><li><a href="/music">Music</a></li><li><a href="/gigs">Gigs</a></li><li><a href="/shop">Shop</a></li><li><a href="/bookings">Bookings</a></li><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/weddings">Weddings</a></li><li><a href="/arabic-dj-dubai">Arabic DJ</a></li><li><a href="/news">News</a></li><li><a href="/press">Press kit</a></li><li><a href="https://www.owvrsz.com">OWVRSZ</a></li></ul>
+    </div>
+    <div>
+      <p class="eyebrow" style="margin-bottom:12px">Follow</p>
+      <ul><li><a href="https://www.instagram.com/djowmusic">Instagram</a></li><li><a href="https://www.tiktok.com/@djowmusic">TikTok</a></li><li><a href="https://www.youtube.com/c/DJOWMUSIC">YouTube</a></li><li><a href="https://open.spotify.com/artist/16UYCDhq3eDZhut2jZDXvv">Spotify</a></li><li><a href="https://soundcloud.com/iamdjow">SoundCloud</a></li><li><a href="https://play.anghami.com/artist/5682555">Anghami</a></li><li><a href="https://t.me/djowmusicc">Telegram</a></li><li><a href="https://www.facebook.com/Djowmusic">Facebook</a></li><li><a href="https://www.x.com/DJOWMUSIC">X</a></li></ul>
+    </div>
+    <div class="legal"><span>&copy; 2026 DJOW MUSIC. All rights reserved.</span>
+      <span><a href="mailto:info@djowmusic.com">info@djowmusic.com</a> &middot; +971 54 518 8640</span></div>
+  </div>
+</footer>
+<script src="assets/site.js?v=0a633a06"></script>
+</body>
+</html>
