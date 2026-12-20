@@ -279,6 +279,7 @@ body.has-player{padding-bottom:76px}
 .reel figcaption{display:flex;justify-content:space-between;align-items:baseline;padding:12px 16px}
 .reel figcaption strong{font-family:"Big Shoulders Display",sans-serif;font-size:24px;text-transform:uppercase;letter-spacing:.02em}
 .reel figcaption span{color:var(--muted);font-size:14px}
+@media (min-width:1000px){.reels-5{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.reels-5 .reel figcaption{padding:10px 12px;gap:8px}.reels-5 .reel figcaption strong{font-size:20px}.reels-5 .reel figcaption span{font-size:13px}}
 @media (max-width:900px){.hero-portrait{display:block;max-width:420px;width:100%;margin-top:28px !important;aspect-ratio:4/5}}
 
 /* RVRS browser demo */
