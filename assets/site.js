@@ -198,3 +198,11 @@ document.querySelectorAll('.signup-form').forEach(function(f){
     .finally(function(){btn.disabled=false;});
   });
 });
+
+/* Footer year and gig month labels update themselves */
+(function(){function run(){var y=new Date().getFullYear();document.querySelectorAll('.cy').forEach(function(e){e.textContent=y;});
+var M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+document.querySelectorAll('.gigs-when').forEach(function(e){var list=document.querySelector('.gigs-list'),seen=[],t=new Date(),today=new Date(t.getFullYear(),t.getMonth(),t.getDate());
+if(list)list.querySelectorAll('.gig').forEach(function(li){var p=(li.dataset.date||'').split('-');if(p.length<3)return;var d=new Date(+p[0],p[1]-1,+p[2]);if(d<today)return;var k=M[p[1]-1]+' '+p[0];if(seen.indexOf(k)<0)seen.push(k);});
+e.textContent=seen.length?('On tour \u00b7 '+(seen.length>1?seen[0]+' - '+seen[seen.length-1]:seen[0])):'On tour';});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();})();
